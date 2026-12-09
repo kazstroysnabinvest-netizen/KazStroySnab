@@ -1,0 +1,2 @@
+# KazStroySnab
+KazStroySnabInvest.kz
