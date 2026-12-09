@@ -1,0 +1,9 @@
+{
+ "_comment": "Логотипы партнёров: {\"name\":\"Название\",\"logo\":\"assets/partners/file.png\"}",
+ "partners": [
+  {"name": "Партнёр 1", "logo": "https://i.ibb.co/BHz0GLXF/785-huge.png"},
+  {"name": "Партнёр 2", "logo": "https://i.ibb.co/cK2WGywK/L-height.webp"},
+  {"name": "Gyproc", "logo": "https://i.ibb.co/Tx25XsKh/Logo-menu-Gyproc-500x500-px-transparent-png.webp"},
+  {"name": "Knauf", "logo": "https://i.ibb.co/pYk17Bj/Knauf-svg.webp"}
+ ]
+}
