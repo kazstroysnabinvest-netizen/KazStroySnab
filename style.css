@@ -86,7 +86,7 @@ svg{width:1.4em;height:1.4em;flex:none;fill:currentColor}
 .stat{background:#fff;border-radius:var(--r);padding:30px 24px;box-shadow:var(--shadow);text-align:center;transition:transform .35s var(--ease)}
 .stat:hover{transform:translateY(-6px)}
 .stat b{display:block;font-size:clamp(2rem,4vw,3rem);color:var(--graphite);font-weight:800;line-height:1}
-.stat span:last-child{display:block;margin-top:10px;color:var(--muted)}
+.stat>span:last-child{display:block;margin-top:10px;color:var(--muted)}
 
 /* Sections */
 .section{padding:96px 0}
@@ -363,3 +363,5 @@ mark{background:rgba(244,123,32,.3);color:inherit;border-radius:3px;padding:0 1p
 .pcard__price{font-weight:800;color:var(--accent-d);font-size:1rem}
 .pcard--noimg .pcard__body{padding-top:20px}
 .ctile--noimg .ctile__body{min-height:78px}
+.partners__more{text-align:center;margin-top:28px;font-size:1.15rem;font-weight:700;color:var(--graphite)}
+.stat b span{display:inline}
